@@ -1,1 +1,1 @@
-`<script src="https://gist.github.com/Spoctex/b3d142ea2a84dbade223e7dfce8c2caa.js"></script>`
+![](https://dbdiagram.io/d/646e435ddca9fb07c4b41a76)

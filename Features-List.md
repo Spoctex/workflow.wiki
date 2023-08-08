@@ -23,7 +23,7 @@
 * Users can create and view comments on issues from their team.
 * Users can only edit comments they've made.
 * Users can only delete comments they've made.
-### 3.A
+### 3.A Replies
 * Users will be able to reply to other comments to keep discussions with the right context
 
 ## 4. Sub-Issue details, creation, deletion, and edits.

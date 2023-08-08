@@ -4,6 +4,9 @@
 # Issues Page (Main Page)
 <img width="1912" alt="Issues page" src="https://github.com/Spoctex/workflow/assets/127973700/08a921f1-2d74-4ea8-b0f0-5f304910df3f">
 
+# Issue Details Page
+<img width="1916" alt="Issue Details Page" src="https://github.com/Spoctex/workflow/assets/127973700/698d3688-1b70-4817-aa04-cbbb450e4420">
+
 # Project Page
 <img width="1274" alt="Project page" src="https://github.com/Spoctex/workflow/assets/127973700/175c0e4d-2906-4e4a-93ca-806a1852ba61">
 

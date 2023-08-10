@@ -3,6 +3,9 @@
 session:{user:{...}},
 teams:{
       [teamId]:{
+            members:{
+                    [memberId]:{...},
+                    },
             globalIssues:{
                           [issueId]:{...},
                          },

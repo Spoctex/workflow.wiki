@@ -1,0 +1,18 @@
+{
+session:{user:{...}},
+teams:{
+      team1:{
+            globalIssues:{
+                          issue1:{...},
+                          issue2:{...}
+                         },
+            project1:{
+                     issue1:{...},
+                     issue2:{...}                       
+                     },
+            project2:{...}
+            },
+      team2:{...},
+      team3:{...}
+}
+}

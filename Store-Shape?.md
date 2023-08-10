@@ -1,4 +1,4 @@
-{
+```{
 session:{user:{...}},
 teams:{
       team1:{
@@ -16,3 +16,4 @@ teams:{
       team3:{...}
 }
 }
+```

@@ -2,19 +2,14 @@
 {
 session:{user:{...}},
 teams:{
-      team1:{
+      [teamId]:{
             globalIssues:{
-                          issue1:{...},
-                          issue2:{...}
+                          [issueId]:{...},
                          },
-            project1:{
-                     issue1:{...},
-                     issue2:{...}                       
+            [projectId]:{
+                     [issueId]:{...},                      
                      },
-            project2:{...}
             },
-      team2:{...},
-      team3:{...}
 }
 }
 ```
